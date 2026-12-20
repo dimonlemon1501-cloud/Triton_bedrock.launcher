@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <style name="Theme.TritonLauncher" parent="Theme.Material3.Dark.NoActionBar">
+    <style name="Theme.TritonLauncher" parent="Theme.AppCompat.NoActionBar">
         <item name="colorPrimary">#00E5FF</item>
+        <item name="colorAccent">#00E5FF</item>
+        <item name="android:windowBackground">#0A0E17</item>
         <item name="android:statusBarColor">#0A0E17</item>
         <item name="android:navigationBarColor">#0A0E17</item>
     </style>
