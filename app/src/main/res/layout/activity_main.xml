@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://android.com"
+    android:id="@+id/rootScroll"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0A0E17"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="TRITON BEDROCK"
+            android:textColor="#00E5FF"
+            android:textSize="26sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Оптимизация FPS • Модпаки • Кастомный оверлей"
+            android:textColor="#8A99B5"
+            android:textSize="13sp"
+            android:layout_marginBottom="16dp" />
+
+        <Button
+            android:id="@+id/btnPlay"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="ИГРАТЬ + ЗАПУСТИТЬ ОВЕРЛЕЙ"
+            android:textStyle="bold"
+            android:textColor="#0A0E17"
+            android:backgroundTint="#00E5FF"
+            android:layout_marginBottom="12dp" />
+
+        <Button
+            android:id="@+id/btnOptimize"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="ОПТИМИЗИРОВАТЬ FPS (options.txt)"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#162033"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="НАСТРОЙКА ЦВЕТА И СТИЛЯ МЕНЮ"
+            android:textColor="#00E5FF"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="12dp">
+
+            <Button
+                android:id="@+id/btnColorCyan"
+                android:layout_width="0dp"
+                android:layout_height="42dp"
+                android:layout_weight="1"
+                android:text="Triton"
+                android:textColor="#000000"
+                android:backgroundTint="#00E5FF"
+                android:layout_marginEnd="6dp" />
+
+            <Button
+                android:id="@+id/btnColorPurple"
+                android:layout_width="0dp"
+                android:layout_height="42dp"
+                android:layout_weight="1"
+                android:text="Неон"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#BB86FC"
+                android:layout_marginEnd="6dp" />
+
+            <Button
+                android:id="@+id/btnColorGreen"
+                android:layout_width="0dp"
+                android:layout_height="42dp"
+                android:layout_weight="1"
+                android:text="Изумруд"
+                android:textColor="#000000"
+                android:backgroundTint="#00E676" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Прозрачность оверлея"
+            android:textColor="#CCCCCC" />
+
+        <SeekBar
+            android:id="@+id/seekAlpha"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="100"
+            android:progress="85"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="СБОРКИ МОДОВ (.mcpack / .mcaddon)"
+            android:textColor="#00E5FF"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnAddAddon"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="+ ДОБАВИТЬ АДДОН В СБОРКУ"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#1E293B"
+            android:layout_marginBottom="6dp" />
+
+        <TextView
+            android:id="@+id/tvAddonList"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Выбрано аддонов: 0"
+            android:textColor="#8A99B5"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnImportAddons"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="УСТАНОВИТЬ СБОРКУ В MINECRAFT"
+            android:textColor="#0A0E17"
+            android:backgroundTint="#00E5FF"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="РЕДАКТОР КНОПОК В ИГРЕ (ОВЕРЛЕЙ)"
+            android:textColor="#00E5FF"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/etBtnName"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:hint="Название кнопки (например: Щит или Клик)"
+            android:textColor="#FFFFFF"
+            android:textColorHint="#64748B"
+            android:background="#162033"
+            android:padding="12dp"
+            android:layout_marginBottom="8dp" />
+
+        <Spinner
+            android:id="@+id/spBtnAction"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="#162033"
+            android:layout_marginBottom="8dp" />
+
+        <Button
+            android:id="@+id/btnCreateOverlayBtn"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="+ ДОБАВИТЬ КНОПКУ В ОВЕРЛЕЙ"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#1E293B"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/tvOverlayButtons"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Активные кнопки: Щит, Кликер"
+            android:textColor="#8A99B5"
+            android:layout_marginBottom="16dp" />
+
+        <Button
+            android:id="@+id/btnPermissions"
+            android:layout_width="match_parent"
+            android:layout_height="46dp"
+            android:text="ВЫДАТЬ РАЗРЕШЕНИЯ (ОВЕРЛЕЙ + КЛИКИ)"
+            android:textColor="#00E5FF"
+            android:backgroundTint="#111827" />
+
+    </LinearLayout>
+</ScrollView>
